@@ -1,0 +1,2420 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "DEV-TERM-PLACENTA-CORD",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3",
+  "producer": "w74-p8-dev-term-placenta-umbilical-vessels",
+  "scope": "Term discoid placenta with 18 actual maternal cotyledon profiles, intact modeled villous tissue in the maternal intervillous space, marginal sinus and fetal chorionic branches, and a registered helical two-artery/one-vein umbilical cord with separated signed routes and bounded insertion-anchored flexure.",
+  "openScope": "Synthetic term developmental engineering reference. Marginal sinus, maternal cotyledon relief and fetal villous groupings are procedural gross teaching anatomy. The continuous cord sheath and placental collar, finite sampled vessel ends, separate signed domains, and simplified chorionic branch components are explicit. Clinical, patient-specific, hemodynamic and external-validation holds apply. The native sheath has a continuous chorionic insertion with measured gap 0 mm. Vessel chart endpoints retain finite registration, and trans-insertion vascular patency remains unverified. vein native proximal (16.7920, 23.5000, 5.0393) mm and distal (23.3374, 148.5000, 13.6722) mm, with 8.724 mm to the nearest rendered chorionic branch from its proximal datum. artery-a native proximal (9.8004, 23.5000, 6.3092) mm and distal (30.0968, 148.5000, 12.4446) mm, with 8.275 mm to the nearest rendered chorionic branch from its proximal datum. artery-b native proximal (12.5991, 23.5000, -0.6978) mm and distal (27.3910, 148.5000, 19.2188) mm, with 7.121 mm to the nearest rendered chorionic branch from its proximal datum. The complete-system 56\u00b3 field retains measured coarse cord sampling limits. Complete common cord and individually signed wall and fluid members carry the resolved vessel evidence.",
+  "canonicalSlug": "term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2",
+  "candidateRun": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached",
+  "package": {
+    "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.hmc",
+    "sha256": "110a04cd52fbe36c9955093a0c483da411955e24aececccabb70f05ccb6acdda",
+    "bytes": 37040860
+  },
+  "strict": {
+    "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/strict/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.hmc",
+    "sha256": "110a04cd52fbe36c9955093a0c483da411955e24aececccabb70f05ccb6acdda",
+    "bytes": 37040860
+  },
+  "reopenMatch": true,
+  "primary": {
+    "meshTriangles": 83856,
+    "meshVertices": 42066,
+    "coordinateWeldedVertices": 42066,
+    "coordinateWeldedEdges": 125784,
+    "coordinateWeldedEulerCharacteristic": 138,
+    "hasHolo": true,
+    "hasSdfb": true,
+    "hasCbld": true,
+    "hasSkl2": true,
+    "hasAref": false,
+    "boundaryEdges": 0,
+    "nonmanifoldEdges": 0,
+    "unbalancedEdges": 0,
+    "degenerateFaces": 0,
+    "shells": [
+      {
+        "triangles": 22464,
+        "signedSixVolumeQuantized": 216119334128164
+      },
+      {
+        "triangles": 1936,
+        "signedSixVolumeQuantized": -98420680975988
+      },
+      {
+        "triangles": 4040,
+        "signedSixVolumeQuantized": -2639249003255
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 1050664154544
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 1042737505409
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 1033676867660
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 979435922272
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 955693548286
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 947045372040
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 935992748474
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 915932982473
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 903153907150
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 902963673255
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 870729409613
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 869203869924
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 842434627808
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 841656207678
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 815841706628
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 778713767599
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 755322070582
+      },
+      {
+        "triangles": 528,
+        "signedSixVolumeQuantized": 710288313116
+      },
+      {
+        "triangles": 8080,
+        "signedSixVolumeQuantized": -650112526202
+      },
+      {
+        "triangles": 8080,
+        "signedSixVolumeQuantized": -331101330354
+      },
+      {
+        "triangles": 8080,
+        "signedSixVolumeQuantized": -329776035180
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 188068669854
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 187986412948
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 187755520353
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 169649601371
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 167461991542
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 165167958028
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 162811061243
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 160354533500
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 118661621401
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 115874438412
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 113120336507
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 110405574280
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 76623902538
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 74971036147
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 73412832680
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 71943803756
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 60176880952
+      },
+      {
+        "triangles": 532,
+        "signedSixVolumeQuantized": 60096005662
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 59831010693
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 59364477017
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 59358224068
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 58435716414
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 57233756697
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 56611274984
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 55571746171
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 55045728514
+      },
+      {
+        "triangles": 640,
+        "signedSixVolumeQuantized": 54896619945
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 7080953545
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 7070439225
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 7049864053
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 7044260215
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 7010344324
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6935375890
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6923905130
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6881189423
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6833939947
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6736313586
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6732092221
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6631931390
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6596451443
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6587537179
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6554565865
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6490695838
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6465336359
+      },
+      {
+        "triangles": 352,
+        "signedSixVolumeQuantized": 6463872844
+      }
+    ]
+  },
+  "cutaways": {
+    "transverse-umbilical-cord-oxygenated-vein": {
+      "pass_": true,
+      "cavityScope": "vein",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-window-vein-outward/export/window-vein-section-source.10d",
+        "sha256": "333abc1aa55ef089e9f11dc8d8368e1602a447b75df6337c315593564ab56252",
+        "bytes": 173504
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-window-vein-outward/export/window-vein.sdfb",
+        "sha256": "075df6b63363830dfe9403979f872c1566bb38d0728aecbf161e1fb0a0c3b44f",
+        "bytes": 152128
+      },
+      "sourcePlaneABCD": [
+        0.0,
+        1.0,
+        0.0,
+        -0.087
+      ],
+      "exactAnatomicalControl": "transverse-umbilical-cord",
+      "angleFromExactNormalDegrees": 0.0,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-sections-attached/export/sections/transverse-umbilical-cord-oxygenated-vein.json",
+        "sha256": "9695ffdcc39f5f443efba0850267e699009586580a6211e312b9856be494e780",
+        "bytes": 1312
+      },
+      "wallTriangles": 1756,
+      "lumenTriangles": 1786,
+      "tissueAndLumenIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#umbilical-vein-oxygenated-lumen"
+      },
+      "localPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 2.3556276620049908e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01642147,
+              0.00777107
+            ],
+            [
+              0.02214126,
+              0.01303331
+            ]
+          ],
+          "vertices": 80
+        }
+      ],
+      "intactPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 2.3556463557200075e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01642195,
+              0.00777084
+            ],
+            [
+              0.02214165,
+              0.0130332
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.1351224771600035e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.02348285,
+              0.00511994
+            ],
+            [
+              0.02736959,
+              0.00885141
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.0535176653050012e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01702451,
+              0.00157214
+            ],
+            [
+              0.02076929,
+              0.00516694
+            ]
+          ],
+          "vertices": 80
+        }
+      ],
+      "matchedIntactContour": {
+        "enclosedPositiveContour": true,
+        "areaM2": 2.3556463557200075e-05,
+        "axes": [
+          0,
+          2
+        ],
+        "boundsM": [
+          [
+            0.01642195,
+            0.00777084
+          ],
+          [
+            0.02214165,
+            0.0130332
+          ]
+        ],
+        "vertices": 80
+      },
+      "boundsResidualM": 4.800000000006188e-07,
+      "relativeSectionAreaError": 7.935705192467332e-06
+    },
+    "transverse-umbilical-cord-artery-a": {
+      "pass_": true,
+      "cavityScope": "arteries",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-window-artery-a-outward/export/window-artery-a-section-source.10d",
+        "sha256": "e82cc5cce34c3a80dd29d837823c6fb6aafba32296054a158d76947897eac38a",
+        "bytes": 151616
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-window-artery-a-outward/export/window-artery-a.sdfb",
+        "sha256": "b5546498959273725745c95c811e11c4f894fce8e3c57a8247e2bcfc64af64a8",
+        "bytes": 130240
+      },
+      "sourcePlaneABCD": [
+        0.0,
+        1.0,
+        0.0,
+        -0.087
+      ],
+      "exactAnatomicalControl": "transverse-umbilical-cord",
+      "angleFromExactNormalDegrees": 0.0,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-sections-attached/export/sections/transverse-umbilical-cord-artery-a.json",
+        "sha256": "1e5e2832b81cfcecb35826def72a4f51ebac146f1bb74df01b1b217e58c0a693",
+        "bytes": 1310
+      },
+      "wallTriangles": 1218,
+      "lumenTriangles": 888,
+      "tissueAndLumenIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#paired-umbilical-arteries-lumen"
+      },
+      "localPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.0535091229350014e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01702523,
+              0.00157211
+            ],
+            [
+              0.02076971,
+              0.00516696
+            ]
+          ],
+          "vertices": 80
+        }
+      ],
+      "intactPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 2.3556463557200075e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01642195,
+              0.00777084
+            ],
+            [
+              0.02214165,
+              0.0130332
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.1351224771600035e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.02348285,
+              0.00511994
+            ],
+            [
+              0.02736959,
+              0.00885141
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.0535176653050012e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01702451,
+              0.00157214
+            ],
+            [
+              0.02076929,
+              0.00516694
+            ]
+          ],
+          "vertices": 80
+        }
+      ],
+      "matchedIntactContour": {
+        "enclosedPositiveContour": true,
+        "areaM2": 1.0535176653050012e-05,
+        "axes": [
+          0,
+          2
+        ],
+        "boundsM": [
+          [
+            0.01702451,
+            0.00157214
+          ],
+          [
+            0.02076929,
+            0.00516694
+          ]
+        ],
+        "vertices": 80
+      },
+      "boundsResidualM": 7.199999999991935e-07,
+      "relativeSectionAreaError": 8.108425972430268e-06
+    },
+    "transverse-umbilical-cord-artery-b": {
+      "pass_": true,
+      "cavityScope": "arteries",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-window-artery-b-outward/export/window-artery-b-section-source.10d",
+        "sha256": "6bf799d93d2c3c6d6f0a24304a55fd9b89533394025bd77abeddbcbd5a452ee3",
+        "bytes": 142400
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-window-artery-b-outward/export/window-artery-b.sdfb",
+        "sha256": "d85316e6ad43c59bb550243ef33df42d56842e6956f6a46a1d2b5e878aadeb2b",
+        "bytes": 121024
+      },
+      "sourcePlaneABCD": [
+        0.0,
+        1.0,
+        0.0,
+        -0.087
+      ],
+      "exactAnatomicalControl": "transverse-umbilical-cord",
+      "angleFromExactNormalDegrees": 0.0,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-sections-attached/export/sections/transverse-umbilical-cord-artery-b.json",
+        "sha256": "af66f813c645d850345772d01a0d0eb7d6c58f051db43cb52bbd37d2e4a579a4",
+        "bytes": 1310
+      },
+      "wallTriangles": 1032,
+      "lumenTriangles": 756,
+      "tissueAndLumenIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#paired-umbilical-arteries-lumen"
+      },
+      "localPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.1350913552649983e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.02348291,
+              0.00512072
+            ],
+            [
+              0.02736979,
+              0.00885197
+            ]
+          ],
+          "vertices": 80
+        }
+      ],
+      "intactPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 2.3556463557200075e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01642195,
+              0.00777084
+            ],
+            [
+              0.02214165,
+              0.0130332
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.1351224771600035e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.02348285,
+              0.00511994
+            ],
+            [
+              0.02736959,
+              0.00885141
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.0535176653050012e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01702451,
+              0.00157214
+            ],
+            [
+              0.02076929,
+              0.00516694
+            ]
+          ],
+          "vertices": 80
+        }
+      ],
+      "matchedIntactContour": {
+        "enclosedPositiveContour": true,
+        "areaM2": 1.1351224771600035e-05,
+        "axes": [
+          0,
+          2
+        ],
+        "boundsM": [
+          [
+            0.02348285,
+            0.00511994
+          ],
+          [
+            0.02736959,
+            0.00885141
+          ]
+        ],
+        "vertices": 80
+      },
+      "boundsResidualM": 7.799999999997045e-07,
+      "relativeSectionAreaError": 2.7417213235946575e-05
+    },
+    "sagittal-placental-disk-maternal-intervillous-oblique": {
+      "pass_": true,
+      "cavityScope": "maternal",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-maternal-outward/export/maternal-section-source.10d",
+        "sha256": "904741bd6e0486a76984d900393b149d7e81eab26d1acd0d095ea337b551de70",
+        "bytes": 383680
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-maternal-outward/export/maternal.sdfb",
+        "sha256": "0ba00939947ebff3a559cd0553b0c91fc5080a0f4eb3d51e6b645fb47b278e2e",
+        "bytes": 248896
+      },
+      "sourcePlaneABCD": [
+        0.07501429158394979,
+        0.9951896016804006,
+        0.06301200493051783,
+        -0.0078014863247307786
+      ],
+      "exactAnatomicalControl": "sagittal-placental-disk",
+      "angleFromExactNormalDegrees": 86.38728464173522,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-sections-attached/export/sections/sagittal-placental-disk-maternal-intervillous-oblique.json",
+        "sha256": "a3e2a68792945c3c0bb77ec881305a826f4d26cdeab8901fbf3fc3c58f739c26",
+        "bytes": 1390
+      },
+      "wallTriangles": 8006,
+      "lumenTriangles": 12186,
+      "tissueAndLumenIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-tissue-and-umbilical-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:development:placenta:term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2:r3#placental-cotyledon-intervillous-chamber"
+      },
+      "localPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.01683123312921652,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.06458464,
+              -0.06396476
+            ],
+            [
+              0.08886895,
+              0.07642918
+            ]
+          ],
+          "vertices": 186
+        }
+      ],
+      "intactPhysicalPositiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.016831537933428842,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.06458564,
+              -0.06396562
+            ],
+            [
+              0.08886872,
+              0.07642899
+            ]
+          ],
+          "vertices": 186
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.0002982183815616371,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01887494,
+              0.07205938
+            ],
+            [
+              0.05189495,
+              0.08844155
+            ]
+          ],
+          "vertices": 76
+        }
+      ],
+      "matchedIntactContour": {
+        "enclosedPositiveContour": true,
+        "areaM2": 0.016831537933428842,
+        "axes": [
+          0,
+          2
+        ],
+        "boundsM": [
+          [
+            -0.06458564,
+            -0.06396562
+          ],
+          [
+            0.08886872,
+            0.07642899
+          ]
+        ],
+        "vertices": 186
+      },
+      "boundsResidualM": 1.000000000001e-06,
+      "relativeSectionAreaError": 1.8109112401187796e-05
+    }
+  },
+  "exactControls": {
+    "transverse-umbilical-cord": {
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-cord-outward/export/cord-section-source.10d",
+        "sha256": "d19acf19b29b13dfd228df14241661a160add773bcbf5706bed8544fd96e1118",
+        "bytes": 654272
+      },
+      "exactPlaneABCD": [
+        0.0,
+        1.0,
+        0.0,
+        -0.087
+      ],
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-sections-attached/export/controls/transverse-umbilical-cord.json",
+        "sha256": "8f29ee34348f063a6ca76d9da56008d1dd55e5c162146577a364ad1a07253605",
+        "bytes": 1320
+      },
+      "scope": "Exact untyped comparative tissue view, neutral positive-space identifier.",
+      "physicalContourRings": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.0002576797525455,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01161837,
+              -0.00102501
+            ],
+            [
+              0.03103922,
+              0.01648782
+            ]
+          ],
+          "vertices": 112
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 2.3556463557200075e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01642195,
+              0.00777084
+            ],
+            [
+              0.02214165,
+              0.0130332
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.1351224771600035e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.02348285,
+              0.00511994
+            ],
+            [
+              0.02736959,
+              0.00885141
+            ]
+          ],
+          "vertices": 80
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.0535176653050012e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01702451,
+              0.00157214
+            ],
+            [
+              0.02076929,
+              0.00516694
+            ]
+          ],
+          "vertices": 80
+        }
+      ],
+      "wallTriangles": 3718,
+      "rawUnassignedTriangles": 894
+    },
+    "sagittal-placental-disk": {
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-primary-attached/export/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.10d",
+        "sha256": "e94cbc6fef00685e9158e84b3a1833ffdb662bab7c4df1e65c40c670be090211",
+        "bytes": 967168
+      },
+      "exactPlaneABCD": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-sections-attached/export/controls/sagittal-placental-disk.json",
+        "sha256": "fc9c2f8ebbe86d7ea9e75830425c0197d27298dcfeacc6645af0cb3b252b712a",
+        "bytes": 1318
+      },
+      "scope": "Exact untyped comparative tissue view, neutral positive-space identifier.",
+      "physicalContourRings": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.007707449074478899,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.10390584,
+              -0.01499974
+            ],
+            [
+              0.10946317,
+              0.09206231
+            ]
+          ],
+          "vertices": 425
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.0038497261051487998,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.08565651,
+              -0.01039888
+            ],
+            [
+              0.08920493,
+              0.01479992
+            ]
+          ],
+          "vertices": 128
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.00022740013135365001,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.02439016,
+              -0.0249902
+            ],
+            [
+              0.05256901,
+              -0.01523046
+            ]
+          ],
+          "vertices": 64
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.00019619933989255004,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.05130701,
+              -0.02449121
+            ],
+            [
+              -0.02568543,
+              -0.01523046
+            ]
+          ],
+          "vertices": 64
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.00015609713954279914,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.0876016,
+              -0.02212957
+            ],
+            [
+              -0.0591881,
+              -0.01523046
+            ]
+          ],
+          "vertices": 65
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.00014181486493025023,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.06047337,
+              -0.02285989
+            ],
+            [
+              0.08489832,
+              -0.01523046
+            ]
+          ],
+          "vertices": 62
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.0001101932347154,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.02398047,
+              -0.0076008
+            ],
+            [
+              0.03841501,
+              0.00369882
+            ]
+          ],
+          "vertices": 62
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 6.95360109359e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.03323548,
+              -0.0076008
+            ],
+            [
+              -0.02412463,
+              0.00369882
+            ]
+          ],
+          "vertices": 62
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 6.263224169910032e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.01265578,
+              0.06100298
+            ],
+            [
+              0.02384914,
+              0.07999445
+            ]
+          ],
+          "vertices": 136
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 4.87262098167498e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.01081226,
+              0.02349999
+            ],
+            [
+              0.02075516,
+              0.03831888
+            ]
+          ],
+          "vertices": 109
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 4.666372937614985e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.00967293,
+              0.04202847
+            ],
+            [
+              0.0157493,
+              0.05348299
+            ]
+          ],
+          "vertices": 98
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 4.341539615325006e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.01788974,
+              0.05970645
+            ],
+            [
+              0.0247919,
+              0.07008797
+            ]
+          ],
+          "vertices": 98
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 2.7778360569150062e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.09896048,
+              -0.00130001
+            ],
+            [
+              -0.09296636,
+              0.00470042
+            ]
+          ],
+          "vertices": 40
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 2.2067871069349752e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.01881441,
+              0.04875894
+            ],
+            [
+              0.02310349,
+              0.05603009
+            ]
+          ],
+          "vertices": 92
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 1.709199361294995e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.00837063,
+              0.03004854
+            ],
+            [
+              0.01274371,
+              0.03597213
+            ]
+          ],
+          "vertices": 88
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 6.60818966105e-06,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.00225214,
+              0.0210333
+            ],
+            [
+              0.0010845,
+              0.02377673
+            ]
+          ],
+          "vertices": 29
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 4.708156275949832e-06,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.06553997,
+              0.02480261
+            ],
+            [
+              0.07112582,
+              0.02628233
+            ]
+          ],
+          "vertices": 34
+        }
+      ],
+      "wallTriangles": 3822,
+      "rawUnassignedTriangles": 2682
+    },
+    "oblique-chorionic-cord-insertion": {
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/seal-primary-attached/export/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.10d",
+        "sha256": "e94cbc6fef00685e9158e84b3a1833ffdb662bab7c4df1e65c40c670be090211",
+        "bytes": 967168
+      },
+      "exactPlaneABCD": [
+        0.2214037214,
+        0.9627023644,
+        0.1559857279,
+        -0.0182
+      ],
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-sections-attached/export/controls/oblique-chorionic-cord-insertion.json",
+        "sha256": "9e8db7c7939d97814e3a4737e483cb02a6a70dee17b171e155d7bba68e945cf3",
+        "bytes": 1383
+      },
+      "scope": "Exact untyped comparative tissue view, neutral positive-space identifier.",
+      "physicalContourRings": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.013872651152545623,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.03159027,
+              -0.05458322
+            ],
+            [
+              0.10687174,
+              0.09211848
+            ]
+          ],
+          "vertices": 210
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.007104684487619076,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01131109,
+              -0.03617825
+            ],
+            [
+              0.08841141,
+              0.07421312
+            ]
+          ],
+          "vertices": 132
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.00010738864610263408,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.00551928,
+              0.08031799
+            ],
+            [
+              0.03036364,
+              0.08787361
+            ]
+          ],
+          "vertices": 50
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.4802513322938088e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.02293866,
+              -0.00857843
+            ],
+            [
+              -0.01080059,
+              -0.00428677
+            ]
+          ],
+          "vertices": 46
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.2344952653911037e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.0112818,
+              -0.02523509
+            ],
+            [
+              -0.00339267,
+              -0.01634293
+            ]
+          ],
+          "vertices": 44
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 1.5916103901095238e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.03937658,
+              0.01477359
+            ],
+            [
+              -0.0302177,
+              0.01909476
+            ]
+          ],
+          "vertices": 44
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 1.426123340592831e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.04554453,
+              0.03030269
+            ],
+            [
+              0.05054291,
+              0.03452784
+            ]
+          ],
+          "vertices": 76
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 8.383776177213567e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.02311921,
+              -0.05824193
+            ],
+            [
+              0.02596858,
+              -0.05243313
+            ]
+          ],
+          "vertices": 42
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.7810429798940097e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.04364141,
+              0.02156039
+            ],
+            [
+              -0.04063461,
+              0.02353835
+            ]
+          ],
+          "vertices": 34
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.5826452688948454e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01701065,
+              -0.02996597
+            ],
+            [
+              -0.01491048,
+              -0.02797683
+            ]
+          ],
+          "vertices": 32
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.4310282704864904e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.03259622,
+              -0.01570444
+            ],
+            [
+              -0.03029221,
+              -0.01410296
+            ]
+          ],
+          "vertices": 34
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.420054798871607e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.03183779,
+              -0.00977188
+            ],
+            [
+              -0.02951964,
+              -0.00849721
+            ]
+          ],
+          "vertices": 30
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.391920302678755e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01479282,
+              -0.03750009
+            ],
+            [
+              -0.01335457,
+              -0.03501806
+            ]
+          ],
+          "vertices": 32
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 2.2104208270491744e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.04548721,
+              0.01305176
+            ],
+            [
+              -0.04284314,
+              0.01412025
+            ]
+          ],
+          "vertices": 34
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 1.8738099781143121e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.01863084,
+              -0.05745413
+            ],
+            [
+              0.01951435,
+              -0.05485616
+            ]
+          ],
+          "vertices": 34
+        }
+      ],
+      "wallTriangles": 6182,
+      "rawUnassignedTriangles": 5842
+    }
+  },
+  "planeReviews": {
+    "transverse-umbilical-cord": {
+      "member": "outputs/controls/transverse-umbilical-cord.json",
+      "reason": "Exact common-cord cross-section. Three true physical outlines are verified against separately typed regional vessel windows."
+    },
+    "sagittal-placental-disk": {
+      "member": "outputs/controls/sagittal-placental-disk.json",
+      "reason": "Exact registered sagittal placental anatomy. A separately named oblique samples the actual maternal space while retaining the villous tissue."
+    },
+    "oblique-chorionic-cord-insertion": {
+      "member": "outputs/controls/oblique-chorionic-cord-insertion.json",
+      "reason": "Exact registered oblique insertion, fetal plate and basal thickness context. Mixed air and cavity labels are neutral."
+    }
+  },
+  "cavityIriGate": {
+    "pass": true
+  },
+  "attachmentAndVascularEndpoints": {
+    "continuousSheath": {
+      "singleContinuousOuterBoundaryComponent": {
+        "triangles": 22464,
+        "boundsM": [
+          [
+            -0.10391248762607574,
+            -0.014999742389800775,
+            -0.09807606786489487
+          ],
+          [
+            0.10946325957775116,
+            0.15049999952316284,
+            0.09415151923894882
+          ]
+        ],
+        "centreM": [
+          0.01840822439229848,
+          0.07632646429981935,
+          0.006849849902571631
+        ],
+        "vertexCount": 11234
+      },
+      "sharedInsertionColumnXZMetres": [
+        0.0130000013,
+        0.0040000017
+      ],
+      "uninterruptedTissueIntervalYM": [
+        0.0178,
+        0.02325
+      ],
+      "physicallyMeasuredSheathToDiscGapM": 0.0,
+      "nativeBoundaryHitsWithinTissueInterval": [],
+      "lowerEndpointInsidePhysicalTissue": true,
+      "scope": "An actual common native tissue shell and uninterrupted insertion-centre tissue witness join disc and proximal sheath."
+    },
+    "vesselEndpointRegistration": {
+      "vein": {
+        "actualNativeProximalCentroidM": [
+          0.016792030097588374,
+          0.0235,
+          0.005039288576823195
+        ],
+        "actualNativeDistalCentroidM": [
+          0.023337400375922263,
+          0.1485,
+          0.013672238601244235
+        ],
+        "proximalAuthorCoordinateResidualM": 4.505518199545831e-08,
+        "distalAuthorCoordinateResidualM": 1.2210334706150125e-08,
+        "nearestChorionicBranchSource": {
+          "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-chorionic-tree-attached/export/registered-chorionic-plate-vessel-profile.10d",
+          "sha256": "60fbc325204d19eee3aa400d4bf559243d613fc7de3fbe248d0ba169e4da2b8b",
+          "bytes": 112320
+        },
+        "nearestRenderedChorionicBranchPoint": {
+          "distanceM": 0.008723864090298288,
+          "triangle": 1379,
+          "triangleVertexIndices": [
+            695,
+            716,
+            696
+          ],
+          "weights": [
+            0.4945232294996207,
+            0.0,
+            0.5054767705003793
+          ],
+          "pointM": [
+            0.022645215654951784,
+            0.02338800281921135,
+            0.011507169228826893
+          ]
+        },
+        "scope": "Finite native fetal-fluid ends are registered to the true lumen walls. The nearest rendered branch is a measured neighboring part, and the chart contains no connector past the proximal finite plane."
+      },
+      "artery-a": {
+        "actualNativeProximalCentroidM": [
+          0.009800382629742015,
+          0.0235,
+          0.006309216044361531
+        ],
+        "actualNativeDistalCentroidM": [
+          0.030096767810016915,
+          0.1485,
+          0.012444576207413596
+        ],
+        "proximalAuthorCoordinateResidualM": 2.4702713966736104e-08,
+        "distalAuthorCoordinateResidualM": 2.288630476448505e-08,
+        "nearestChorionicBranchSource": {
+          "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-chorionic-tree-attached/export/registered-chorionic-plate-vessel-profile.10d",
+          "sha256": "60fbc325204d19eee3aa400d4bf559243d613fc7de3fbe248d0ba169e4da2b8b",
+          "bytes": 112320
+        },
+        "nearestRenderedChorionicBranchPoint": {
+          "distanceM": 0.008274704686507333,
+          "triangle": 4057,
+          "triangleVertexIndices": [
+            2046,
+            2067,
+            2047
+          ],
+          "weights": [
+            0.9320747642850485,
+            0.0,
+            0.06792523571495146
+          ],
+          "pointM": [
+            0.00641109792031135,
+            0.02325419123336202,
+            0.013853953604911257
+          ]
+        },
+        "scope": "Finite native fetal-fluid ends are registered to the true lumen walls. The nearest rendered branch is a measured neighboring part, and the chart contains no connector past the proximal finite plane."
+      },
+      "artery-b": {
+        "actualNativeProximalCentroidM": [
+          0.01259905904070541,
+          0.0235,
+          -0.0006978123520735269
+        ],
+        "actualNativeDistalCentroidM": [
+          0.027391011830068278,
+          0.1485,
+          0.019218760782436235
+        ],
+        "proximalAuthorCoordinateResidualM": 6.206977092672445e-09,
+        "distalAuthorCoordinateResidualM": 3.388152891518955e-08,
+        "nearestChorionicBranchSource": {
+          "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-chorionic-tree-attached/export/registered-chorionic-plate-vessel-profile.10d",
+          "sha256": "60fbc325204d19eee3aa400d4bf559243d613fc7de3fbe248d0ba169e4da2b8b",
+          "bytes": 112320
+        },
+        "nearestRenderedChorionicBranchPoint": {
+          "distanceM": 0.00712139772630684,
+          "triangle": 9443,
+          "triangleVertexIndices": [
+            4763,
+            4784,
+            4764
+          ],
+          "weights": [
+            0.5627393281017462,
+            0.0,
+            0.4372606718982538
+          ],
+          "pointM": [
+            0.014544527131645758,
+            0.023409088085709705,
+            -0.007547717059967004
+          ]
+        },
+        "scope": "Finite native fetal-fluid ends are registered to the true lumen walls. The nearest rendered branch is a measured neighboring part, and the chart contains no connector past the proximal finite plane."
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/author.py",
+      "sha256": "6a8761bc14a14a4f417da588268dbae99015d9930456d102f10d1eb474e8e4d4",
+      "bytes": 88612
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/authorship.n3",
+      "sha256": "c077208658ea9fd0a133d8d0cdbcf6e730952ee4a3a17010ee17a037e1427420",
+      "bytes": 974
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/compile-element.log",
+      "sha256": "8532968b0f556ce3970724da0cd2721bc672c377b05148f5525e669e81a32f0e",
+      "bytes": 863
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/compile-term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.log",
+      "sha256": "d5586efaf6f1af6337b35f1f736451aa61723287eefb7a1145a4da42e1111d7b",
+      "bytes": 1148
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/element-all-actual.log",
+      "sha256": "cced0dd6595d4d5c52ae77a899cc7226cc32f6d9b83661bcb728176260c66aef",
+      "bytes": 172106
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/element-rig-readback.log",
+      "sha256": "875efa034fd46bf4ab7db00705fdbe54674f13e42a3a63cbdacdbc435f5bc4e7",
+      "bytes": 14773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/element.n3",
+      "sha256": "d389255f4732477a68b18d52927f2e516e2ec81cb2c5a22ddccb9e934a9763d4",
+      "bytes": 64729
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/element.q42",
+      "sha256": "14fdfd0869d1da195e7609fa943f0e0ef16113d38efed6e0d4f3841c6b4601e2",
+      "bytes": 13230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/element.shacl.ttl",
+      "sha256": "3f045d8f8ca1dc6d6461d15a5f5b65829111b3a686f84f0ec89f27d28b3a3feb",
+      "bytes": 679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/element.shex",
+      "sha256": "9d023a4831e4e4c1d265500b25a736c3acc6ec259da984ae4f4ab9193bf2438d",
+      "bytes": 469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/chorionic-plate-vessels.vibe",
+      "sha256": "54b9d2410e7dda21b703e7f44ad8b9b437596877425dff7d180754105dd10f17",
+      "bytes": 392578
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/cord.vibe",
+      "sha256": "6a0567ee6f15896bf6f9b27a9294292b9eb77ae8cb569c5147bc077764fa0494",
+      "bytes": 632061
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/exact-native-cut-displays.vibe",
+      "sha256": "a1987950649074c6a014d9b288984d0fbf9104f7838f2513ab81fe9a6cf56368",
+      "bytes": 1764126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/fluid-artery-a.vibe",
+      "sha256": "e0f0108a777fe3f028ad62ebc3434e6aa8f224a6b79d54da5d74179beb15e35d",
+      "bytes": 143528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/fluid-artery-b.vibe",
+      "sha256": "df6cef1cb14e30f57b3067208ca9a6aa3e4bb52e9c1203872bb9dc4bb77ba40c",
+      "bytes": 143485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/fluid-vein.vibe",
+      "sha256": "95fa57eb1019a56938d25160080bd4254095ce89d29178b63c34c9f2941b0f1d",
+      "bytes": 143490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/maternal-basal-display.vibe",
+      "sha256": "a1bb5c9bf084f65341b58cc916c7d0d0a8b3dcf1f663ac16afdd2bf741217226",
+      "bytes": 238702
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/maternal.vibe",
+      "sha256": "e35b5d847862716f33914d4432ac92b2ee21bb87523aa221436f3baa2d7bc452",
+      "bytes": 253592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/native-sections.vibe",
+      "sha256": "e05bb3e288fcd31c4a679d228b94ebb356aa09584f2d37966b16782fd47bbebf",
+      "bytes": 2252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/registered-helical-vessel-dissection.vibe",
+      "sha256": "95d7cab79e2c97b58517b423417ff70d58b3c56caf2173cf9b4d94258a647849",
+      "bytes": 428057
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/whole-term-placenta.vibe",
+      "sha256": "edf6c8e8d43efb271bf32921e70dc3c0a1ee16e42f825980d478d30c54b73219",
+      "bytes": 1770313
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/window-artery-a.vibe",
+      "sha256": "db75ac2cc96d937a76f43ff57f6babae3db4193e3557e46fe22272fe41912e7d",
+      "bytes": 35168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/window-artery-b.vibe",
+      "sha256": "feb12d7eb707a54d00c462b13a5f0cb2c4d2297af2f1dbca7b035cc2b1b42400",
+      "bytes": 35139
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authoring/window-vein.vibe",
+      "sha256": "db317bea0205e1b04f41a8050e284085aba56e6be770812689aef74aff9c7d21",
+      "bytes": 35121
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/authorship.n3",
+      "sha256": "c077208658ea9fd0a133d8d0cdbcf6e730952ee4a3a17010ee17a037e1427420",
+      "bytes": 974
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/controls/oblique-chorionic-cord-insertion.json",
+      "sha256": "9e8db7c7939d97814e3a4737e483cb02a6a70dee17b171e155d7bba68e945cf3",
+      "bytes": 1383
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/controls/sagittal-placental-disk.json",
+      "sha256": "fc9c2f8ebbe86d7ea9e75830425c0197d27298dcfeacc6645af0cb3b252b712a",
+      "bytes": 1318
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/controls/transverse-umbilical-cord.json",
+      "sha256": "8f29ee34348f063a6ca76d9da56008d1dd55e5c162146577a364ad1a07253605",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/cord-section-source.10d",
+      "sha256": "d19acf19b29b13dfd228df14241661a160add773bcbf5706bed8544fd96e1118",
+      "bytes": 654272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/cord.sdfb",
+      "sha256": "21c078961cd775cb0b21630719a6e4649280f0727ec080a42811c343534847a0",
+      "bytes": 321472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/element.n3",
+      "sha256": "d389255f4732477a68b18d52927f2e516e2ec81cb2c5a22ddccb9e934a9763d4",
+      "bytes": 64729
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/element.q42",
+      "sha256": "14fdfd0869d1da195e7609fa943f0e0ef16113d38efed6e0d4f3841c6b4601e2",
+      "bytes": 13230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/element.shacl.ttl",
+      "sha256": "3f045d8f8ca1dc6d6461d15a5f5b65829111b3a686f84f0ec89f27d28b3a3feb",
+      "bytes": 679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/element.shex",
+      "sha256": "9d023a4831e4e4c1d265500b25a736c3acc6ec259da984ae4f4ab9193bf2438d",
+      "bytes": 469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/fluid-artery-a-section-source.10d",
+      "sha256": "b8e5fec55900fb2304a980b6322d11e4c9ddab8631a87727abcf19bc62641b15",
+      "bytes": 279680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/fluid-artery-a.sdfb",
+      "sha256": "92108bb5fb7418e543a975443d2c486dc50343b17474d44c3ae58b8ef5697a3f",
+      "bytes": 202816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/fluid-artery-b-section-source.10d",
+      "sha256": "f1fc824c339fa84fd4b9484213d0bb9574da714d3b5139800c77c77dba831c0e",
+      "bytes": 281984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/fluid-artery-b.sdfb",
+      "sha256": "399a5b6780be271dadbcd4e5e9a137e7d38ebc65a7825bf6550e3025a884801c",
+      "bytes": 205120
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/fluid-vein-section-source.10d",
+      "sha256": "956df8a658eba3dd88a1a3d335aa5e9a3200c803be828cf7e8182bde3579c86b",
+      "bytes": 292352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/fluid-vein.sdfb",
+      "sha256": "62ad5312b421129e5043b6db4644603e0b6068d76578841aa383b306e308dfe5",
+      "bytes": 215488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/manifest.q42.yaml",
+      "sha256": "3b13a2923dce7976fc8d676cf30456945218b488cc8df004683b4f837e2e6bcb",
+      "bytes": 731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/maternal-section-source.10d",
+      "sha256": "904741bd6e0486a76984d900393b149d7e81eab26d1acd0d095ea337b551de70",
+      "bytes": 383680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/maternal.sdfb",
+      "sha256": "0ba00939947ebff3a559cd0553b0c91fc5080a0f4eb3d51e6b645fb47b278e2e",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/ontology-verification.json",
+      "sha256": "90b24d306c8d4affc58b21ad6be44562d69753fe1960c063f313220944224137",
+      "bytes": 5563
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/sections/sagittal-placental-disk-maternal-intervillous-oblique.json",
+      "sha256": "a3e2a68792945c3c0bb77ec881305a826f4d26cdeab8901fbf3fc3c58f739c26",
+      "bytes": 1390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/sections/transverse-umbilical-cord-artery-a.json",
+      "sha256": "1e5e2832b81cfcecb35826def72a4f51ebac146f1bb74df01b1b217e58c0a693",
+      "bytes": 1310
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/sections/transverse-umbilical-cord-artery-b.json",
+      "sha256": "af66f813c645d850345772d01a0d0eb7d6c58f051db43cb52bbd37d2e4a579a4",
+      "bytes": 1310
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/sections/transverse-umbilical-cord-oxygenated-vein.json",
+      "sha256": "9695ffdcc39f5f443efba0850267e699009586580a6211e312b9856be494e780",
+      "bytes": 1312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/species.md",
+      "sha256": "0f5c4e2981ff345d2743f4f41c1f812b344e2f5cdf89930189e8a73edd6198e9",
+      "bytes": 3155
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/chorionic-tree/chorionic-clearance.json",
+      "sha256": "bc61aca319949c18742202de6a9231f69fbb140e93739ddd57fd2757249e3f0a",
+      "bytes": 3783
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/chorionic-tree/front-view-assumed.png",
+      "sha256": "355f9243e28a99341633fc932175a62c2e968354d12f594fb43305b30617df56",
+      "bytes": 192876
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/chorionic-tree/registered-chorionic-plate-vessel-profile.10d",
+      "sha256": "60fbc325204d19eee3aa400d4bf559243d613fc7de3fbe248d0ba169e4da2b8b",
+      "bytes": 112320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/chorionic-tree/side-view-assumed.png",
+      "sha256": "309468f6c55b2205b10f0d74b8d839de426c423a27d04d6e4bfbdf78598ad8a0",
+      "bytes": 188749
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/chorionic-tree/three-quarter-view-assumed.png",
+      "sha256": "2e1eddafc4bc06d5699bb995580c01634a09dc99edbff4220914750969525088",
+      "bytes": 217754
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/maternal-basal-display/display-registration.json",
+      "sha256": "f70fd54c2f85bb4a40b2833b3b83ab7346fe3755f701a5eea8102848c14f33a3",
+      "bytes": 838
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/maternal-basal-display/front-view-assumed.png",
+      "sha256": "b52d42146b947fda19407241ca0be4bc0f675592601ca92814f902cf35dd876c",
+      "bytes": 260239
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/maternal-basal-display/maternal-basal-cotyledons-rotated-display.10d",
+      "sha256": "9f6665b889f865e2a42b30cb0ff916e77218c766c7a3202580adfb4d91f98553",
+      "bytes": 115776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/maternal-basal-display/side-view-assumed.png",
+      "sha256": "cd530d8d5bc18857b3c20c06e830aa8beb182d957e24d52b90aefcfc78283f88",
+      "bytes": 245300
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/maternal-basal-display/three-quarter-view-assumed.png",
+      "sha256": "4b53c2e1be49f5cecddcbeb4f515acc3dc81d3784cb5dd214c621c4f7112eb9a",
+      "bytes": 351680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/oblique-chorionic-cord-insertion/front-view-assumed.png",
+      "sha256": "357596015077e91e5c1eb2cd6b862324d3d6816c8dc20400c0b90443f05dbf84",
+      "bytes": 252222
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/oblique-chorionic-cord-insertion/side-view-assumed.png",
+      "sha256": "8dd4babc5ed7358d300a15b51a3ca0076030725c6f841cfcd5a44bb511681e64",
+      "bytes": 265155
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/oblique-chorionic-cord-insertion/three-quarter-view-assumed.png",
+      "sha256": "5880e886980b136da6a0767afc31aa716d871a517797890b6203eeb3cc09dd8e",
+      "bytes": 297707
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/oblique-chorionic-cord-insertion.10d",
+      "sha256": "ae22726c711d1f887d791fbb66d3b262ad30d1beb0bb4f5db1428f89577a56c3",
+      "bytes": 283584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/registered-maternal-intervillous-view.10d",
+      "sha256": "0265d030c9ba5af560f0063fc9a5174ff788495c50e5e36beab3fb2145399640",
+      "bytes": 243072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/sagittal-placental-disk/front-view-assumed.png",
+      "sha256": "951f620ee10a68e0e40851f23f86e67894cf05aa5810298bb10174be71ba1cea",
+      "bytes": 332153
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/sagittal-placental-disk/side-view-assumed.png",
+      "sha256": "37cbed8ff7a4b68932277ea20f6592e86a2f88bf8fe6f8fe359428e873e711fe",
+      "bytes": 235340
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/sagittal-placental-disk/three-quarter-view-assumed.png",
+      "sha256": "33525b517e572520988e159a67311bb7bf5230642dca6daf38fb5844efda4b58",
+      "bytes": 326490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/sagittal-placental-disk.10d",
+      "sha256": "7da81c99a5a010f20e935f2aa418465f40de1e2e66615497ca27031a3a5b37e6",
+      "bytes": 283968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/transverse-umbilical-cord/front-view-assumed.png",
+      "sha256": "524ca78ad511d221b877950a31b8e0304df7748a5bc5fe3d1edc8e013aa323af",
+      "bytes": 298860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/transverse-umbilical-cord/side-view-assumed.png",
+      "sha256": "d640120539e8178bf2eef4d6215c1542c7f1185c0bba5653ce32575b182f093a",
+      "bytes": 297386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/transverse-umbilical-cord/three-quarter-view-assumed.png",
+      "sha256": "db168a8c2d16207ab0097d5c45d67d2572af449b2988337a1030e21ff9bb101b",
+      "bytes": 363409
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/native-open-context/transverse-umbilical-cord.10d",
+      "sha256": "3ddf9faaa57bce7fcd43154ce012aff12c39522a8845bf1320febcd2d7e351ed",
+      "bytes": 576448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/vessel-dissection/dissection-verification.json",
+      "sha256": "fa167b1f92135811adea463b8dadf1a032d3fe620f40543254c7addbfbffd027",
+      "bytes": 1487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/vessel-dissection/front-view-assumed.png",
+      "sha256": "a8019fce69f884c50cecd9853027745055cb128a41fb17ab04ce22aa0db23c36",
+      "bytes": 260068
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/vessel-dissection/registered-three-vessel-lumen-dissection.10d",
+      "sha256": "8ddc59b24f437d6621c071181e3056730d4efe71891894eb32be56f230bf111a",
+      "bytes": 221312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/vessel-dissection/side-view-assumed.png",
+      "sha256": "ada62aa3d2cf208e5d39ee5a67b9d18e3e7d6bd549b91612a9185c670d2ae7c9",
+      "bytes": 260822
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/supplementary/vessel-dissection/three-quarter-view-assumed.png",
+      "sha256": "ae99623221b895c3bbb13d50a5b4102dc3c39883a59e44f05006fe4a7ded75ad",
+      "bytes": 277476
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.10d",
+      "sha256": "e94cbc6fef00685e9158e84b3a1833ffdb662bab7c4df1e65c40c670be090211",
+      "bytes": 967168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.q42",
+      "sha256": "6aeee54ad29af79a390746effdccb7bb882257c2b8abef6f53a0ba04a3dae5a0",
+      "bytes": 13230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.sdfb",
+      "sha256": "d9612c9c026a79266ee872a077c3bd27b912c74ea2e615456018eccaca986926",
+      "bytes": 187840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/author.py",
+      "sha256": "6a8761bc14a14a4f417da588268dbae99015d9930456d102f10d1eb474e8e4d4",
+      "bytes": 88612
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198",
+      "bytes": 2421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/native-bounded-cord-rig.json",
+      "sha256": "4ffc3a0f7a72ae8480eebe42775f3be9532aacdb7efdfbcc827e9984a98a2684",
+      "bytes": 37368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/native-physical-tissue-and-vessel-fit.json",
+      "sha256": "14a152393480b40d4de20d926cb3a8854e575b8cdb0b5063ab0470cc92bb2850",
+      "bytes": 48105
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/native-proper-crossing-screen.json",
+      "sha256": "300c2d09ef83fd4b1177788f13496f797564df452c02ccaff597e47957daa9ab",
+      "bytes": 668
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/native-section-audit.json",
+      "sha256": "2f2f667bcd31baf548fec52aa655d9f98ff4ab0e6dbdcad18f659761b5a4e4c2",
+      "bytes": 34392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/native-signed-route-audit.json",
+      "sha256": "0e26a0b8ef317d14a322f3171374e6f95f4e93ccdee8db24e249d4d95e974560",
+      "bytes": 31502
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/verification/source-admission-and-registration.json",
+      "sha256": "6a0737c96e896dd015e46548150b4a6dacc3788cd211d7f641452733b479d205",
+      "bytes": 2490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/window-artery-a-section-source.10d",
+      "sha256": "e82cc5cce34c3a80dd29d837823c6fb6aafba32296054a158d76947897eac38a",
+      "bytes": 151616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/window-artery-a.sdfb",
+      "sha256": "b5546498959273725745c95c811e11c4f894fce8e3c57a8247e2bcfc64af64a8",
+      "bytes": 130240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/window-artery-b-section-source.10d",
+      "sha256": "6bf799d93d2c3c6d6f0a24304a55fd9b89533394025bd77abeddbcbd5a452ee3",
+      "bytes": 142400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/window-artery-b.sdfb",
+      "sha256": "d85316e6ad43c59bb550243ef33df42d56842e6956f6a46a1d2b5e878aadeb2b",
+      "bytes": 121024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/window-vein-section-source.10d",
+      "sha256": "333abc1aa55ef089e9f11dc8d8368e1602a447b75df6337c315593564ab56252",
+      "bytes": 173504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/export/window-vein.sdfb",
+      "sha256": "075df6b63363830dfe9403979f872c1566bb38d0728aecbf161e1fb0a0c3b44f",
+      "bytes": 152128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/FMA-placenta-label.log",
+      "sha256": "01495824ecc71faebc6da5e2c78bfcf0a6493a94acb2f6763f9f58234e113f44",
+      "bytes": 222
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/FMA-umbilical-artery-label.log",
+      "sha256": "5fb13bcc1536ef3d7123ac81a71da74786c10a397971b5bd3afa2db7bb6ce84f",
+      "bytes": 238
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/FMA-umbilical-vein-label.log",
+      "sha256": "7f1a70afdbd2f45548adec0a37d729dd70d6bd6229e3adfa43108d4063fa03e3",
+      "bytes": 234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/FMA-villous-group-label.log",
+      "sha256": "bf6ce99498c833dc2453c32e585a3abaf2acfe555ab1d0bd73cf25d63fc28d4a",
+      "bytes": 238
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/manifest.q42.yaml",
+      "sha256": "3b13a2923dce7976fc8d676cf30456945218b488cc8df004683b4f837e2e6bcb",
+      "bytes": 731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/member-verification.json",
+      "sha256": "abfdfc7d9a6039e39f6a72405ac540fb9497b18b89e0bd68e06a4193624a5c0d",
+      "bytes": 11018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/native-model-validation.json",
+      "sha256": "10d9c3fc16674ad95f1e27bf5eb5ab8209c26bdf7a3b44364f1ebc3df58143b6",
+      "bytes": 6784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/native-model.log",
+      "sha256": "94f44b147e15b9f4efb85ef60381791f58f46da58c056097142c33e386029c77",
+      "bytes": 31444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/native-rig-q42-parity.json",
+      "sha256": "14981a4268858e5f7eda8ab40c56e899d7a8f69dc7b8aa330e4acd2b58be4cb0",
+      "bytes": 7393
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/ontology-verification.json",
+      "sha256": "90b24d306c8d4affc58b21ad6be44562d69753fe1960c063f313220944224137",
+      "bytes": 5563
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/preview/front-view-assumed.png",
+      "sha256": "9169302f310c7650c48e0b99b5f09ef54f88ffed02b01b442433bb649045bc4c",
+      "bytes": 310157
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/preview/index.html",
+      "sha256": "a1cd1bc34132f2bd77c4caebad50def9743fd5cd7b7753817c8175a73b53f529",
+      "bytes": 1334979
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/preview/review-receipt.json",
+      "sha256": "747688fc180d2f540a65db8c3bf2c375d151c37e63c17c4fe2165c1a4b90acb7",
+      "bytes": 4037
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/preview/side-view-assumed.png",
+      "sha256": "7a988fc22b02945ece5b62ba6505ff832bb3b4b64e5f61232e23284928340fcc",
+      "bytes": 309287
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/preview/three-quarter-view-assumed.png",
+      "sha256": "782087dbe478caa921ecec1b3eff2b653f142b344bc66044c3badfb8dd91b3f9",
+      "bytes": 364420
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/preview.log",
+      "sha256": "3810f44eb808471b57966933eb13e1320e9f631272815f782528b3c6cb223501",
+      "bytes": 133
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/produce.log",
+      "sha256": "ab54f2e2d9a13a110ae57bcd5dc66ab5f2498c0d456def99ea91ba919d965383",
+      "bytes": 438
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/reopen.log",
+      "sha256": "4ee8e92b592b770b990a395a53e045bcce89507174ab4ad3132ff3768de2c138",
+      "bytes": 452
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/source.vibe",
+      "sha256": "99cccf043e7ffa8240a5b1301ce886c597ccda46427bf24ea1d110cba11e5a92",
+      "bytes": 7746
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/species.md",
+      "sha256": "0f5c4e2981ff345d2743f4f41c1f812b344e2f5cdf89930189e8a73edd6198e9",
+      "bytes": 3155
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/strict/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.hmc",
+      "sha256": "110a04cd52fbe36c9955093a0c483da411955e24aececccabb70f05ccb6acdda",
+      "bytes": 37040860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2-all-actual.log",
+      "sha256": "815cf7dfd0dfcab291dd40d99a94e88c671f4bf7272c70be0b5b6b7cef96ab0e",
+      "bytes": 172201
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2-rig-readback.log",
+      "sha256": "2a5de5573163f5a4c7d610e811b86cda8cc626d0cda6187e86de26816dbad3ea",
+      "bytes": 14868
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.hmc",
+      "sha256": "110a04cd52fbe36c9955093a0c483da411955e24aececccabb70f05ccb6acdda",
+      "bytes": 37040860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/term-discoid-placenta-maternal-cotyledons-chorionic-plate-and-helical-three-vessel-umbilical-cord-skl2.q42",
+      "sha256": "6aeee54ad29af79a390746effdccb7bb882257c2b8abef6f53a0ba04a3dae5a0",
+      "bytes": 13230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/UBERON-placenta-label.log",
+      "sha256": "41b89d2ff0d2d23c2b3ae14779cd3a58ad6037b5113c933b89f6f4175603e618",
+      "bytes": 222
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/UBERON-villous-group-label.log",
+      "sha256": "6d44c489cf7fafae4ea7460ba92396c7ab25890a1c289839d42babd5414a1fc3",
+      "bytes": 238
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/canonical-attached/verify.log",
+      "sha256": "78b042b642699fcdd7fbd60cca13147755374c7dd1dd75d224784e5ad9a1db47",
+      "bytes": 4490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198",
+      "bytes": 2421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-bounded-cord-rig.json",
+      "sha256": "4ffc3a0f7a72ae8480eebe42775f3be9532aacdb7efdfbcc827e9984a98a2684",
+      "bytes": 37368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-physical-tissue-and-vessel-fit.json",
+      "sha256": "14a152393480b40d4de20d926cb3a8854e575b8cdb0b5063ab0470cc92bb2850",
+      "bytes": 48105
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-proper-crossing-screen.json",
+      "sha256": "300c2d09ef83fd4b1177788f13496f797564df452c02ccaff597e47957daa9ab",
+      "bytes": 668
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-section-audit.json",
+      "sha256": "2f2f667bcd31baf548fec52aa655d9f98ff4ab0e6dbdcad18f659761b5a4e4c2",
+      "bytes": 34392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/native-signed-route-audit.json",
+      "sha256": "0e26a0b8ef317d14a322f3171374e6f95f4e93ccdee8db24e249d4d95e974560",
+      "bytes": 31502
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/selection.json",
+      "sha256": "f7b1644f1540dfbbe2e104fbccda33c1ec711db170d453f62b544d082c33b219",
+      "bytes": 8015
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/dev-term-placenta-cord-r3/source-admission-and-registration.json",
+      "sha256": "6a0737c96e896dd015e46548150b4a6dacc3788cd211d7f641452733b479d205",
+      "bytes": 2490
+    }
+  ]
+}
